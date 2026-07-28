@@ -88,28 +88,6 @@ IndoBERT achieved the highest overall accuracy, outperforming traditional machin
 
 ---
 
-## 📂 Repository Structure
-
-```
-spotify-sentiment-analysis/
-│
-├── notebook/
-│   └── spotify_sentiment_analysis.ipynb
-│
-├── data/
-│   └── dataset_sample.csv
-│
-├── images/
-│   ├── workflow.png
-│   ├── confusion_matrix_indobert.png
-│   └── model_comparison.png
-│
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## 🚀 Future Improvements
 
 - Address class imbalance using resampling techniques or weighted loss functions.
